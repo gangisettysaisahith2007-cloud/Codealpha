@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lingo - Premium Translation SaaS</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon-wrapper">
+          <img src="/assets/logo.svg" alt="Lingo Logo" class="logo-img" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iIzRhOTBlMiIvPjwvc3ZnPg=='">
+        </div>
+        <span>Lingo</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/translate" class="nav-link">Translator</a></li>
+        <li><a href="/history" class="nav-link">History</a></li>
+        <li><a href="/favorites" class="nav-link">Favorites</a></li>
+        <li><a href="/about" class="nav-link">About</a></li>
+        <li><a href="/contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn theme-toggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="hamburger icon-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer">
+    <ul class="mobile-nav-menu">
+      <li><a href="/" class="mobile-link">Home</a></li>
+      <li><a href="/translate" class="mobile-link">Translator</a></li>
+      <li><a href="/history" class="mobile-link">History</a></li>
+      <li><a href="/favorites" class="mobile-link">Favorites</a></li>
+      <li><a href="/about" class="mobile-link">About</a></li>
+      <li><a href="/contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-mesh"></div>
+    <div class="hero-container">
+      <div class="hero-badge fade-in">Next Gen Translation</div>
+      <h1 class="hero-title fade-in">Break Language Barriers <span class="text-gradient">Instantly</span></h1>
+      <p class="hero-subtitle fade-in">Experience the next generation of neural machine translation. Seamless, accurate, and blazingly fast across 100+ languages.</p>
+      <div class="hero-ctas fade-in">
+        <a href="/translate" class="btn btn-primary">Try Translator Free</a>
+        <a href="/about" class="btn btn-secondary">How It Works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section reveal-element">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Powerful Translation Tools</h2>
+        <p class="section-desc">Advanced functionality to help you communicate seamlessly across boundaries.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card glass">
+          <div class="feature-icon-wrapper icon-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </div>
+          <h3 class="feature-card-title">100+ Languages</h3>
+          <p class="feature-card-desc">Translate across a massive array of global languages with high-fidelity contextual accuracy powered by AI.</p>
+        </div>
+        <div class="feature-card glass">
+          <div class="feature-icon-wrapper icon-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+          </div>
+          <h3 class="feature-card-title">Voice Dictation</h3>
+          <p class="feature-card-desc">Speak naturally and let our advanced speech-to-text models capture your words with precision.</p>
+        </div>
+        <div class="feature-card glass">
+          <div class="feature-icon-wrapper icon-red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+          </div>
+          <h3 class="feature-card-title">Text-to-Speech</h3>
+          <p class="feature-card-desc">Listen to translations with native accents to perfect your pronunciation and comprehension.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits-section reveal-element">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Why Choose Lingo?</h2>
+        <p class="section-desc">Built for professionals who demand accuracy, speed, and reliability.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card glass">
+          <div class="feature-icon-wrapper icon-purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 class="benefit-card-title">Enterprise Security</h3>
+          <p class="benefit-card-desc">Your data is encrypted end-to-end. We never store or share your translations with third parties.</p>
+        </div>
+        <div class="benefit-card glass">
+          <div class="feature-icon-wrapper icon-yellow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+          </div>
+          <h3 class="benefit-card-title">Blazing Fast Speed</h3>
+          <p class="benefit-card-desc">Get translations in milliseconds with our optimized neural network infrastructure globally.</p>
+        </div>
+        <div class="benefit-card glass">
+          <div class="feature-icon-wrapper icon-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          </div>
+          <h3 class="benefit-card-title">Save History & Favorites</h3>
+          <p class="benefit-card-desc">Never lose a translation. Bookmark favorites and search your full history instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Metrics -->
+  <section class="metrics-section reveal-element">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Trusted Globally</h2>
+        <p class="section-desc">Our platform delivers reliable translation services worldwide.</p>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-card glass">
+          <div class="metric-num" id="counter-translations">0</div>
+          <div class="metric-label">Translations Completed</div>
+        </div>
+        <div class="metric-card glass">
+          <div class="metric-num" id="counter-languages">100+</div>
+          <div class="metric-label">Supported Languages</div>
+        </div>
+        <div class="metric-card glass">
+          <div class="metric-num" id="counter-uptime">99.9%</div>
+          <div class="metric-label">System Uptime</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section reveal-element">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <h2 class="section-title">What Our Users Say</h2>
+        <p class="section-desc">Join thousands of satisfied professionals using Lingo daily.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card glass">
+          <div>
+            <div class="stars-rating">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="testimonial-quote">"Lingo has transformed how our international team communicates. The accuracy is remarkable and it's incredibly fast."</p>
+          </div>
+          <div class="client-meta">
+            <div class="client-avatar">SK</div>
+            <div class="client-details">
+              <span class="client-name">Sarah Kim</span>
+              <span class="client-role">Product Manager, TechCorp</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card glass">
+          <div>
+            <div class="stars-rating">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="testimonial-quote">"The voice input feature is a game-changer. I can speak in English and my team gets instant translations in Japanese."</p>
+          </div>
+          <div class="client-meta">
+            <div class="client-avatar">MR</div>
+            <div class="client-details">
+              <span class="client-name">Marcus Rivera</span>
+              <span class="client-role">Freelance Consultant</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card glass">
+          <div>
+            <div class="stars-rating">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="testimonial-quote">"Clean interface, fast translations, and the history feature helps me keep track of everything. Highly recommend."</p>
+          </div>
+          <div class="client-meta">
+            <div class="client-avatar">AL</div>
+            <div class="client-details">
+              <span class="client-name">Aiko Tanaka</span>
+              <span class="client-role">Localization Specialist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="reveal-element" style="background: var(--bg-primary); text-align: center;">
+    <div class="section-container">
+      <h2 class="section-title" style="max-width: 700px; margin: 0 auto 16px;">Ready to Break Language Barriers?</h2>
+      <p class="section-desc" style="max-width: 600px; margin: 0 auto 32px;">Start translating instantly. No sign-up required.</p>
+      <a href="/translate" class="btn btn-primary" style="font-size: 1.1rem; padding: 18px 40px;">Get Started Free</a>
+    </div>
+  </section>
+
+  <!-- Full Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-branding">
+        <a href="/" class="logo">
+          <div class="logo-icon-wrapper">
+            <img src="/assets/logo.svg" alt="Lingo Logo" class="logo-img" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iIzRhOTBlMiIvPjwvc3ZnPg=='">
+          </div>
+          <span>Lingo</span>
+        </a>
+        <p class="footer-desc">Next-generation neural machine translation platform. Break language barriers with AI-powered precision.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+          <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">Product</h4>
+        <ul>
+          <li><a href="/translate">Translator</a></li>
+          <li><a href="/history">History</a></li>
+          <li><a href="/favorites">Favorites</a></li>
+          <li><a href="#">API</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">Company</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">Legal</h4>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Security</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p class="copyright">&copy; 2026 Lingo Translation SaaS. All rights reserved.</p>
+        <a href="#" class="scroll-top-btn" aria-label="Scroll to top">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollToTopFloating" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <script src="/js/shared.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
